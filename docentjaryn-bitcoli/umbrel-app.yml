@@ -2,7 +2,7 @@ manifestVersion: 1
 id: docentjaryn-bitcoli
 category: bitcoin
 name: BitcoLi2
-version: "0.0.8.1"
+version: "0.0.8.2"
 tagline: Self-hosted Lightning wallet for people you trust.
 icon: https://bitcoli.com/img/icon-bv2.svg
 description: >-
@@ -106,6 +106,7 @@ releaseNotes: >-
   - proxy server BitcoLi nyní provádí v pravidelných intervalech ping na Tor adresu uzlu a hledá nejrychlejší okruh, což zajistí stabilnější připojení.
   - vylepšena obnova dat
   - možnost přepnou uzel do stavu údržby což zastaví zpracování plateb a zajistí zálohování opravdu všeho
+  - optimalizace komunika4n9ho protokolu
   makám na tom....
 submitter: DocentJaryn
 submission: https://github.com/DocentJaryn/BitcoLi/pull/1189
