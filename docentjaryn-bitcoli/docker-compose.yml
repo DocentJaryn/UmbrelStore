@@ -10,7 +10,7 @@ services:
   app:
     user: "1000:1000"
 #    build: .
-    image:  docentjaryn/bitcoli-app:0.0.8@sha256:4368decee2eef852fb7029d52591a33263e363027a9a7743064410e5c20cd81b
+    image:  docentjaryn/bitcoli-app:0.0.8@sha256:d12c073ffc15a0a9e9b75b38dbb0f8bb6cea686da0302e06eb05c90f087741ce
 #    container_name: bitcoli-app
     ports:
 #      - "27608:27608"     # UI
@@ -44,7 +44,7 @@ services:
   worker:
     user: "1000:1000"
 #    build: .
-    image:  docentjaryn/bitcoli-app:0.0.8@sha256:4368decee2eef852fb7029d52591a33263e363027a9a7743064410e5c20cd81b
+    image:  docentjaryn/bitcoli-app:0.0.8@sha256:d12c073ffc15a0a9e9b75b38dbb0f8bb6cea686da0302e06eb05c90f087741ce
 #    container_name: bitcoli-worker
     environment:
       BITCOLI_MYSQL_HOST: "docentjaryn-bitcoli_mariadb_1"
