@@ -1,2 +1,3 @@
 HiddenServiceDir /data/app-$APP_ID-api
 HiddenServicePort 80 $APP_BITCOLI_API_IP:$APP_BITCOLI_API_PORT
+HiddenServiceNumIntroductionPoints 6
