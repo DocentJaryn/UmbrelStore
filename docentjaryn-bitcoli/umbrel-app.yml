@@ -96,8 +96,6 @@ developer: BitcoLi
 website: https://bitcoli.com/bv2
 dependencies:
   - lightning
-repo: 
-support: 
 port: 8889
 gallery:
   - https://bitcoli.com/bv2/img/ubrel-main.png
@@ -109,4 +107,6 @@ releaseNotes: >-
   - optimalizace komunika4n9ho protokolu
   makám na tom....
 submitter: DocentJaryn
-submission: https://github.com/DocentJaryn/BitcoLi/pull/1189
+submission: 
+support: https://github.com/DocentJaryn/BitcoLi/issues
+repo: https://github.com/DocentJaryn/BitcoLi
