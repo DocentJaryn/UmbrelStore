@@ -2,7 +2,7 @@ manifestVersion: 1
 id: docentjaryn-bitcoli
 category: bitcoin
 name: BitcoLi2
-version: "0.0.8.4"
+version: "0.0.8.5"
 tagline: Self-hosted Lightning wallet for people you trust.
 icon: https://bitcoli.com/img/icon-bv2.svg
 description: >-
@@ -101,6 +101,8 @@ gallery:
   - https://bitcoli.com/bv2/img/ubrel-main.png
 path: ""
 releaseNotes: >-
+  This security update upgrades the bundled Tor sidecar to 0.4.9.11, restoring Tor connectivity and including the latest Tor security fixes. The primary app version is unchanged.
+  
   - proxy server BitcoLi nyní provádí v pravidelných intervalech ping na Tor adresu uzlu a hledá nejrychlejší okruh, což zajistí stabilnější připojení.
   - vylepšena obnova dat
   - možnost přepnou uzel do stavu údržby což zastaví zpracování plateb a zajistí zálohování opravdu všeho
