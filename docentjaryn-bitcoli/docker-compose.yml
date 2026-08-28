@@ -43,6 +43,7 @@ services:
       default:
           ipv4_address: $APP_BITCOLI_API_IP
   worker:
+    init: true
     user: "1000:1000"
 #    build: .
     image:  docentjaryn/bitcoli-app:0.0.8@sha256:ba113883332891761afa87836cf1db2a07555ca3910d031145529d2b704a8a8f
